@@ -10,3 +10,11 @@ Memahami proses *containerization* aplikasi: membuat Dockerfile, membangun image
 
 ## Teknologi
 Python 3.12, Flask 3.0.2, Docker Desktop (WSL 2)
+
+kalkulator-docker/
+├── app.py
+├── requirements.txt
+├── Dockerfile
+├── .dockerignore
+├── README.md
+└── image/
