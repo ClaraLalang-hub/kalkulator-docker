@@ -20,3 +20,4 @@ kalkulator-docker/
 ├── .dockerignore
 ├── README.md
 └── image/
+'''
