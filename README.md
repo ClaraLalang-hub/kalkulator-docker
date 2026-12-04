@@ -24,3 +24,48 @@ kalkulator-docker/
 ├── README.md
 └── image/
 ```
+
+## Penjelasan Dockerfile
+
+| Instruksi | Fungsi |
+|---|---|
+| `FROM python:3.12-slim` | Memakai image dasar Python versi ringan |
+| `WORKDIR /app` | Menentukan folder kerja di dalam container |
+| `COPY requirements.txt .` | Menyalin daftar dependensi lebih dulu agar cache layer dimanfaatkan |
+| `RUN pip install --no-cache-dir -r requirements.txt` | Memasang Flask saat build image |
+| `COPY app.py .` | Menyalin kode aplikasi ke container |
+| `EXPOSE 5000` | Menandai port yang dipakai aplikasi |
+| `CMD ["python", "app.py"]` | Perintah yang dijalankan saat container start |
+
+## Cara Menjalankan
+
+```bash
+docker build -t kalkulator-app .
+docker run -d -p 5000:5000 --name kalkulator kalkulator-app
+```
+
+Buka aplikasi: http://localhost:5000
+
+## Hasil Pengujian
+
+| No | Input | Hasil yang Diharapkan | Hasil Aktual |
+|---|---|---|---|
+| 1 | 10 + 5 | 15.0 | 15.0 |
+| 2 | 10 - 5 | 5.0 | 5.0 |
+| 3 | 10 * 5 | 50.0 | 50.0 |
+| 4 | 10 / 4 | 2.5 | 2.5 |
+| 5 | 10 / 0 | Pesan error | Tidak bisa membagi dengan nol |
+
+## Screenshot
+
+### 1. Docker berhasil terpasang (hello-world)
+
+Masukkan screenshot hasil pengujian Docker.
+
+### 2. Docker Container berjalan
+
+Masukkan screenshot Docker Desktop.
+
+### 3. Tampilan aplikasi kalkulator
+
+Masukkan screenshot aplikasi di browser.
