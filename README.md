@@ -1,3 +1,4 @@
+
 # Kalkulator Sederhana dengan Docker
 
 Aplikasi web kalkulator sederhana (tambah, kurang, kali, bagi) yang dibuat dengan Python Flask dan dijalankan di dalam Docker container.
@@ -13,6 +14,7 @@ Memahami proses containerisasi aplikasi: membuat Dockerfile, membangun image, da
 Python 3.12, Flask, Docker Desktop (WSL 2)
 
 ## Struktur Proyek
+
 ```text
 kalkulator-docker/
 ├── app.py
@@ -21,3 +23,4 @@ kalkulator-docker/
 ├── .dockerignore
 ├── README.md
 └── image/
+```
