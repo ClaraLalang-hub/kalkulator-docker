@@ -67,7 +67,6 @@ Container kalkulator berhasil dijalankan melalui Docker Desktop. Hal ini ditanda
 
 **Gambar 1.** Tampilan Docker Desktop saat container kalkulator berjalan.
 
-## Screenshot
 
 ### 1. Docker berhasil terpasang (hello-world)
 
