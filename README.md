@@ -135,3 +135,9 @@ Selama proses pembuatan dan pengujian aplikasi kalkulator berbasis web menggunak
 | 2 | Aplikasi tidak dapat diakses melalui browser. | Memeriksa status container dan memastikan port 5000 sudah terhubung dengan benar. |
 | 3 | Terjadi kesalahan ketika melakukan operasi pembagian dengan nol. | Menambahkan penanganan kesalahan agar aplikasi menampilkan pesan bahwa pembagian dengan nol tidak diperbolehkan. |
 | 4 | Aplikasi membutuhkan pengaturan lingkungan agar dapat dijalankan pada komputer lain. | Menggunakan Docker untuk mengemas aplikasi beserta dependensinya ke dalam container. |
+
+## Referensi
+
+1. Docker Inc. (n.d.). *Docker Documentation*. https://docs.docker.com/
+2. Pallets Projects. (n.d.). *Flask Documentation*. https://flask.palletsprojects.com/
+3. Python Software Foundation. (n.d.). *Python Documentation*. https://docs.python.org/3/
