@@ -56,6 +56,17 @@ Buka aplikasi: http://localhost:5000
 | 4 | 100 / 4 | 25.0 | 25.0 |
 | 5 | 100 / 0 | Pesan error | Tidak bisa membagi dengan nol |
 
+
+## Screenshot
+
+### 1. Docker Container Berhasil Dijalankan
+
+Container kalkulator berhasil dijalankan melalui Docker Desktop. Hal ini ditandai dengan indikator berwarna hijau dan port 5000:5000.
+
+![Docker Container Running](image/Gambar1.jpeg)
+
+**Gambar 1.** Tampilan Docker Desktop saat container kalkulator berjalan.
+
 ## Screenshot
 
 ### 1. Docker berhasil terpasang (hello-world)
