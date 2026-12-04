@@ -114,3 +114,15 @@ Pengujian operasi pembagian dengan memasukkan angka 100 dan 0 pada operasi pemba
 | 2 | 100 - 15 | 85.0 | 85.0 |
 | 3 | 100 * 15 | 1500.0 | 1500.0 |
 | 4 | 100 / 4 | 25.0 | 25.0 |
+
+@'
+## Pembahasan
+
+Berdasarkan proses pembuatan dan pengujian, aplikasi kalkulator berbasis web berhasil dibuat menggunakan bahasa pemrograman Python dengan framework Flask. Aplikasi ini memiliki empat operasi dasar matematika, yaitu penjumlahan, pengurangan, perkalian, dan pembagian.
+
+Docker digunakan untuk menjalankan aplikasi di dalam container. Dengan menggunakan Docker, aplikasi beserta kebutuhan dependensinya dapat dikemas sehingga lebih mudah dijalankan tanpa harus melakukan pengaturan lingkungan Python secara manual pada komputer lain.
+
+Berdasarkan hasil pengujian, seluruh operasi perhitungan berhasil menghasilkan nilai sesuai dengan yang diharapkan. Pengujian juga dilakukan terhadap pembagian dengan nol. Pada kondisi tersebut, aplikasi menampilkan pesan kesalahan "Tidak bisa membagi dengan nol" sehingga aplikasi dapat menangani input yang tidak valid dengan baik.
+
+Dengan demikian, penggunaan Docker membantu proses menjalankan dan mengemas aplikasi agar lebih konsisten, sedangkan Flask digunakan untuk membangun aplikasi kalkulator berbasis web.
+'@ | Add-Content README.md
