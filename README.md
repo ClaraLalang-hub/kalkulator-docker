@@ -97,6 +97,11 @@ Pengujian operasi pembagian menggunakan angka 100 dan 4.
 
 ![Pengujian Pembagian](image/Gambar6.jpeg)
 
+### e.Pengujian Pembagian dengan nol
+
+Pengujian operasi pembagian dengan memasukkan angka 100 dan 0 pada operasi pembagian.Aplikasi menampilkan pesan kesalahan karena pembagian dengan nol tidak diperbolehkan.
+
+![Pengujian Pembagian](image/Gambar7.jpeg)
 **Gambar 6.** Hasil pengujian pembagian.
 
 ### 4. Hasil Pengujian
