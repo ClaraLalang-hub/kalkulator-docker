@@ -124,3 +124,14 @@ Docker digunakan untuk menjalankan aplikasi di dalam container. Dengan menggunak
 Berdasarkan hasil pengujian, seluruh operasi perhitungan berhasil menghasilkan nilai sesuai dengan yang diharapkan. Pengujian juga dilakukan terhadap pembagian dengan nol. Pada kondisi tersebut, aplikasi menampilkan pesan kesalahan "Tidak bisa membagi dengan nol" sehingga aplikasi dapat menangani input yang tidak valid dengan baik.
 
 Dengan demikian, penggunaan Docker membantu proses menjalankan dan mengemas aplikasi agar lebih konsisten, sedangkan Flask digunakan untuk membangun aplikasi kalkulator berbasis web.
+
+## Kendala dan Solusi
+
+Selama proses pembuatan dan pengujian aplikasi kalkulator berbasis web menggunakan Docker, terdapat beberapa kendala yang ditemukan. Berikut adalah kendala dan solusi yang dilakukan:
+
+| No. | Kendala | Solusi |
+|---|---|---|
+| 1 | Docker Desktop belum aktif sehingga aplikasi tidak dapat dijalankan menggunakan Docker. | Membuka Docker Desktop dan memastikan Docker sudah berjalan. |
+| 2 | Aplikasi tidak dapat diakses melalui browser. | Memeriksa status container dan memastikan port 5000 sudah terhubung dengan benar. |
+| 3 | Terjadi kesalahan ketika melakukan operasi pembagian dengan nol. | Menambahkan penanganan kesalahan agar aplikasi menampilkan pesan bahwa pembagian dengan nol tidak diperbolehkan. |
+| 4 | Aplikasi membutuhkan pengaturan lingkungan agar dapat dijalankan pada komputer lain. | Menggunakan Docker untuk mengemas aplikasi beserta dependensinya ke dalam container. |
