@@ -67,15 +67,10 @@ Container kalkulator berhasil dijalankan melalui Docker Desktop. Hal ini ditanda
 
 **Gambar 1.** Tampilan Docker Desktop saat container kalkulator berjalan.
 
+### 2. Aplikasi Kalkulator Berhasil Dibuka
 
-### 1. Docker berhasil terpasang (hello-world)
+Aplikasi kalkulator berhasil dijalankan melalui Docker dan dapat diakses menggunakan browser melalui alamat http://localhost:5000.
 
-Masukkan screenshot hasil pengujian Docker.
+![Aplikasi Kalkulator](image/Gambar2.jpeg)
 
-### 2. Docker Container berjalan
-
-Masukkan screenshot Docker Desktop.
-
-### 3. Tampilan aplikasi kalkulator
-
-Masukkan screenshot aplikasi di browser.
+**Gambar 2.** Tampilan aplikasi kalkulator yang berhasil dijalankan.
