@@ -1,5 +1,21 @@
 
-# Kalkulator Sederhana dengan Docker
+<div align="center">
+
+<img src="image/banner.png" width="100%" alt="Kalkulator Docker">
+
+# 🧮 KALKULATOR DOCKER
+
+### Aplikasi Kalkulator Berbasis Web
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+</div>
+
+---
+
+# ## 📌Kalkulator Sederhana dengan Docker
 
 Aplikasi web kalkulator sederhana (tambah, kurang, kali, bagi) yang dibuat dengan Python Flask dan dijalankan di dalam Docker container.
 
@@ -10,7 +26,7 @@ Aplikasi web kalkulator sederhana (tambah, kurang, kali, bagi) yang dibuat denga
 ## Tujuan
 Memahami proses containerisasi aplikasi: membuat Dockerfile, membangun image, dan menjalankan aplikasi dalam container menggunakan Docker Desktop dan WSL 2.
 
-## Teknologi
+## 🛠️ Teknologi yang Digunakan
 Python 3.12, Flask, Docker Desktop (WSL 2)
 
 ## Struktur Proyek
@@ -106,7 +122,7 @@ Pengujian operasi pembagian dengan memasukkan angka 100 dan 0 pada operasi pemba
 
 ### 4. Hasil Pengujian
 
-## Hasil Pengujian
+## 🧪 Hasil Pengujian
 
 | No | Input | Hasil yang Diharapkan | Hasil Aktual |
 |---|---|---|---|
@@ -115,7 +131,7 @@ Pengujian operasi pembagian dengan memasukkan angka 100 dan 0 pada operasi pemba
 | 3 | 100 * 15 | 1500.0 | 1500.0 |
 | 4 | 100 / 4 | 25.0 | 25.0 |
 
-## Pembahasan
+## 💡 Pembahasan
 
 Berdasarkan proses pembuatan dan pengujian, aplikasi kalkulator berbasis web berhasil dibuat menggunakan bahasa pemrograman Python dengan framework Flask. Aplikasi ini memiliki empat operasi dasar matematika, yaitu penjumlahan, pengurangan, perkalian, dan pembagian.
 
@@ -125,7 +141,7 @@ Berdasarkan hasil pengujian, seluruh operasi perhitungan berhasil menghasilkan n
 
 Dengan demikian, penggunaan Docker membantu proses menjalankan dan mengemas aplikasi agar lebih konsisten, sedangkan Flask digunakan untuk membangun aplikasi kalkulator berbasis web.
 
-## Kendala dan Solusi
+## ⚙️ Kendala dan Solusi
 
 Selama proses pembuatan dan pengujian aplikasi kalkulator berbasis web menggunakan Docker, terdapat beberapa kendala yang ditemukan. Berikut adalah kendala dan solusi yang dilakukan:
 
@@ -136,7 +152,7 @@ Selama proses pembuatan dan pengujian aplikasi kalkulator berbasis web menggunak
 | 3 | Terjadi kesalahan ketika melakukan operasi pembagian dengan nol. | Menambahkan penanganan kesalahan agar aplikasi menampilkan pesan bahwa pembagian dengan nol tidak diperbolehkan. |
 | 4 | Aplikasi membutuhkan pengaturan lingkungan agar dapat dijalankan pada komputer lain. | Menggunakan Docker untuk mengemas aplikasi beserta dependensinya ke dalam container. |
 
-## Referensi
+## 📚 Referensi
 
 1. Docker Inc. (n.d.). *Docker Documentation*. https://docs.docker.com/
 2. Pallets Projects. (n.d.). *Flask Documentation*. https://flask.palletsprojects.com/
