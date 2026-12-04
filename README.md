@@ -50,11 +50,11 @@ Buka aplikasi: http://localhost:5000
 
 | No | Input | Hasil yang Diharapkan | Hasil Aktual |
 |---|---|---|---|
-| 1 | 10 + 5 | 15.0 | 15.0 |
-| 2 | 10 - 5 | 5.0 | 5.0 |
-| 3 | 10 * 5 | 50.0 | 50.0 |
-| 4 | 10 / 4 | 2.5 | 2.5 |
-| 5 | 10 / 0 | Pesan error | Tidak bisa membagi dengan nol |
+| 1 | 100 + 15 | 115.0 | 115.0 |
+| 2 | 100 - 15 | 85.0 | 85.0 |
+| 3 | 100 * 15 | 1500.0 | 1500.0 |
+| 4 | 100 / 4 | 25.0 | 25.0 |
+| 5 | 100 / 0 | Pesan error | Tidak bisa membagi dengan nol |
 
 ## Screenshot
 
