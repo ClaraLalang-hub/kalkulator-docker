@@ -74,3 +74,40 @@ Aplikasi kalkulator berhasil dijalankan melalui Docker dan dapat diakses menggun
 ![Aplikasi Kalkulator](image/Gambar2.jpeg)
 
 **Gambar 2.** Tampilan aplikasi kalkulator yang berhasil dijalankan.
+
+
+### 3. Pengujian Aplikasi
+
+#### a. Pengujian Penjumlahan
+
+Pengujian operasi penjumlahan menggunakan angka 100 dan 15.
+
+![Pengujian Penjumlahan](image/Gambar3.jpeg)
+
+**Gambar 3.** Hasil pengujian penjumlahan.
+
+#### b. Pengujian Pengurangan
+
+Pengujian operasi pengurangan menggunakan angka 100 dan 15.
+
+![Pengujian Pengurangan](image/Gambar4.jpeg)
+
+**Gambar 4.** Hasil pengujian pengurangan.
+
+#### c. Pengujian Perkalian
+
+Pengujian operasi perkalian menggunakan angka 100 dan 15.
+
+![Pengujian Perkalian](image/Gambar5.jpeg)
+
+**Gambar 5.** Hasil pengujian perkalian.
+
+#### d. Pengujian Pembagian
+
+Pengujian operasi pembagian menggunakan angka 100 dan 4.
+
+![Pengujian Pembagian](image/Gambar6.jpeg)
+
+**Gambar 6.** Hasil pengujian pembagian.
+
+### 4. Hasil Pengujian
