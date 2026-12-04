@@ -46,17 +46,6 @@ docker run -d -p 5000:5000 --name kalkulator kalkulator-app
 
 Buka aplikasi: http://localhost:5000
 
-## Hasil Pengujian
-
-| No | Input | Hasil yang Diharapkan | Hasil Aktual |
-|---|---|---|---|
-| 1 | 100 + 15 | 115.0 | 115.0 |
-| 2 | 100 - 15 | 85.0 | 85.0 |
-| 3 | 100 * 15 | 1500.0 | 1500.0 |
-| 4 | 100 / 4 | 25.0 | 25.0 |
-| 5 | 100 / 0 | Pesan error | Tidak bisa membagi dengan nol |
-
-
 ## Screenshot
 
 ### 1. Docker Container Berhasil Dijalankan
@@ -111,3 +100,12 @@ Pengujian operasi pembagian menggunakan angka 100 dan 4.
 **Gambar 6.** Hasil pengujian pembagian.
 
 ### 4. Hasil Pengujian
+
+## Hasil Pengujian
+
+| No | Input | Hasil yang Diharapkan | Hasil Aktual |
+|---|---|---|---|
+| 1 | 100 + 15 | 115.0 | 115.0 |
+| 2 | 100 - 15 | 85.0 | 85.0 |
+| 3 | 100 * 15 | 1500.0 | 1500.0 |
+| 4 | 100 / 4 | 25.0 | 25.0 |
