@@ -1,9 +1,7 @@
 
 <div align="center">
 
-<img src="image/banner.png" width="100%" alt="Kalkulator Docker">
-
-# 🧮 KALKULATOR DOCKER
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=KALKULATOR%20DOCKER&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aplikasi%20Kalkulator%20Berbasis%20Web&descAlignY=60&descSize=18" width="100%" alt="Kalkulator Docker">
 
 ### Aplikasi Kalkulator Berbasis Web
 
@@ -15,7 +13,7 @@
 
 ---
 
-# ## 📌Kalkulator Sederhana dengan Docker
+## 📌Kalkulator Sederhana dengan Docker
 
 Aplikasi web kalkulator sederhana (tambah, kurang, kali, bagi) yang dibuat dengan Python Flask dan dijalankan di dalam Docker container.
 
